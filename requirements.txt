@@ -1,0 +1,5 @@
+# 电脑端（实测：WSL2 Ubuntu 22.04.5，Python 3.10.12）
+numpy==1.26.4
+cyclonedds==0.10.2
+# unitree_sdk2py 1.0.1，源码安装，提交 814556d15970dd2ecf1c9984e845ca02ab07e206
+# git clone https://github.com/unitreerobotics/unitree_sdk2_python && cd unitree_sdk2_python && git checkout 814556d && pip install -e .

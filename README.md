@@ -26,6 +26,37 @@ Unitree Go2 四足机器人的**边走边建图 + 网页点图导航**。用狗�
    sudo sysctl -w net.core.rmem_max=16777216 net.core.rmem_default=4194304
    ```
 
+## 测试环境
+
+以下为作者实测可用的版本（2026-12-14 从狗和电脑上直接读取）。其他版本未必不行，但没测过。
+
+**机械狗**
+
+| 项目 | 版本 |
+|---|---|
+| 型号 | Unitree Go2（硬件版本号 20） |
+| 系统 | Ubuntu 20.04.5 LTS，内核 5.10.176-rt86+（aarch64） |
+| OTA 引擎 | 1.2.1.4 |
+| 狗上 Python | 3.8.10 |
+| 狗上 cyclonedds / numpy | 0.10.2 / 1.24.4（系统自带，`dog/go2_scan_udp.py` 只用到这些） |
+| 额外运行的服务 | DDS 中继（安全域 0 ↔ 开放域 1，本仓库不含）、Wi-Fi 自动联网 |
+
+**电脑**
+
+| 项目 | 版本 |
+|---|---|
+| 系统 | Windows 11 + WSL2 Ubuntu 22.04.5 LTS |
+| Python | 3.10.12 |
+| unitree_sdk2py | 1.0.1（提交 `814556d15970dd2ecf1c9984e845ca02ab07e206`） |
+| cyclonedds（Python 包 / C 库） | 0.10.2 / 0.10.x 源码编译 |
+| numpy | 1.26.4 |
+
+```bash
+pip install -r requirements.txt
+git clone https://github.com/unitreerobotics/unitree_sdk2_python
+cd unitree_sdk2_python && git checkout 814556d && pip install -e .
+```
+
 ## 使用
 
 ```bash
