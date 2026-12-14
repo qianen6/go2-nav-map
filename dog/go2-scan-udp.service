@@ -1,0 +1,13 @@
+[Unit]
+Description=Go2 compact 2D scan over UDP to the nav PC (read-only, no motion)
+After=network.target go2-relay.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -u /opt/go2-scan/go2_scan_udp.py
+Restart=always
+RestartSec=2
+Nice=5
+
+[Install]
+WantedBy=multi-user.target
