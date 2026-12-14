@@ -35,7 +35,15 @@ Unitree Go2 四足机器人的**边走边建图 + 网页点图导航**。用狗�
 | 项目 | 版本 |
 |---|---|
 | 型号 | Unitree Go2（硬件版本号 20） |
-| 系统 | Ubuntu 20.04.5 LTS，内核 5.10.176-rt86+（aarch64） |
+| 系统 | Ubuntu 20.04.5 LTS，内核 5.10.176-rt86+ #74（2024-10-16 编译，aarch64） |
+| 软件包 | 1.1.15（发布号 1.1.15.1，官方发布 2026-05-11） |
+| 运动控制 mcf | 1.0.0.75 |
+| sport_mode | 1.0.7.30 |
+| obstacles_avoid（自带避障） | 1.1.0.5 |
+| unitree_lidar / 雷达 SLAM | 2.0.0.17 / 2.0.0.67 |
+| motor_module | 1.2.10.10 |
+| video_hub / webrtc_bridge | 1.0.9.1 / 1.5.1.2 |
+| network_manager | 2.0.0.8 |
 | OTA 引擎 | 1.2.1.4 |
 | 狗上 Python | 3.8.10 |
 | 狗上 cyclonedds / numpy | 0.10.2 / 1.24.4（系统自带，`dog/go2_scan_udp.py` 只用到这些） |
